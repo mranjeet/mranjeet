@@ -2,7 +2,7 @@
 
 <img align="right" alt="Coding" width="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnBvOWc5NzJsNW1jbnc2NHdobzN3cnJ1OW5ubjYzNDhhdmh5ZzgzeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ORQ6Jd6TWfGOGm6YsQ/giphy.gif">
 
-- 🔭 I’m currently working as a **Sr. Flutter Developer** at **OTFCoder Pvt Ltd**.
+- 🔭 I’m currently working as a **Sr. Flutter Developer** at **SafeKT Technologies Pvt Ltd**.
 - 📱 **Technically Sophisticated Professional** with **5+ years** of experience in Mobile App Development.
 - 🛠️ Deep expertise in **Flutter, BLOC, Provider**, and **Native Android (Java/Kotlin)**.
 - 🎯 Focused on designing reusable code modules and translating business requirements into technical solutions.
